@@ -4,3 +4,4 @@
 - 2023-06-17: update README with setup instructions
 - 2023-06-17: fix royalty calculation
 - 2023-06-20: clean up unused imports
+- 2023-06-22: add security notes
