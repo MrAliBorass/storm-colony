@@ -11,3 +11,4 @@
 - 2023-06-28: refactor contract for gas efficiency
 - 2023-06-28: clean up unused imports
 - 2023-06-29: add security notes
+- 2023-06-29: update license headers
